@@ -1,0 +1,25 @@
+li.ant-list-item[data-template] {
+  display: none;
+}
+
+h1 {
+  font-style: italic;
+  font-size: 50px;
+  color: white;
+}
+
+h2 {
+  font-size: 35px;
+  color: white;
+}
+
+body {
+  background-color: rgb(113, 147, 219);
+}
+
+.creator {
+  margin-left: 590px;
+  padding-bottom: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
